@@ -9,8 +9,8 @@ A production-ready backend starter using:
 ## 🛠 Setup
 
 ```bash
-git clone https://github.com/iXION82/backend-starter
-cd backend-starter
+git clone https://github.com/iXION82/Backend-starter
+cd Backend-starter
 npm install
 cp .env.example .env
 npm run dev
